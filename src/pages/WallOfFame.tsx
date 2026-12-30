@@ -14,7 +14,7 @@ const mediaItems: MediaItem[] = [
   {
     id: '1',
     type: 'image',
-    url: '/images/afshanCaricature.png',
+    url: `${import.meta.env.BASE_URL}images/afshanCaricature.png`,
     colSpan: 1,
     rowSpan: 1,
     aspectRatio: '1/1'
@@ -38,7 +38,7 @@ const mediaItems: MediaItem[] = [
   {
     id: '4',
     type: 'image',
-    url: '/images/einstine.png',
+    url: `${import.meta.env.BASE_URL}images/einstine.png`,
     colSpan: 1,
     rowSpan: 1,
     aspectRatio: '1/1'
@@ -62,7 +62,7 @@ const mediaItems: MediaItem[] = [
   {
     id: '7',
     type: 'image',
-    url: '/images/oracleaward.jpg',
+    url: `${import.meta.env.BASE_URL}images/oracleaward.jpg`,
     colSpan: 1,
     rowSpan: 1,
     aspectRatio: '1/1'
@@ -70,7 +70,7 @@ const mediaItems: MediaItem[] = [
   {
     id: '8',
     type: 'image',
-    url: '/images/afshanAward.jpg',
+    url: `${import.meta.env.BASE_URL}images/afshanAward.jpg`,
     colSpan: 1,
     rowSpan: 2,
     aspectRatio: '1/2'
@@ -78,7 +78,7 @@ const mediaItems: MediaItem[] = [
   {
     id: '9',
     type: 'image',
-    url: '/images/afshanCaricatureful.png',
+    url: `${import.meta.env.BASE_URL}images/afshanCaricatureful.png`,
     colSpan: 1,
     rowSpan: 1,
     aspectRatio: '1/1'
@@ -91,7 +91,7 @@ const mediaItems: MediaItem[] = [
     rowSpan: 1,
     aspectRatio: '1/1'
   }
-  // {
+  // { 
   //   id: '11',
   //   type: 'video',
   //   url: '/videos/clgVid.mp4',

@@ -10,7 +10,7 @@ export default function Resume() {
   // };
 
   const handleDownload = () => {
-    const pdfUrl = '/images/afshankhatri_AI.pdf'; // Path to your pre-saved PDF in public folder
+    const pdfUrl = `${import.meta.env.BASE_URL}images/afshankhatri_AI.pdf`; // Path to your pre-saved PDF in public folder
     const link = document.createElement('a');
     link.href = pdfUrl;
     link.download = 'AfshanKhatri_Resume.pdf'; // File name when downloading

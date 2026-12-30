@@ -177,8 +177,8 @@ export default function Home({ onNavigate }: HomeProps) {
                           <div className="w-full h-full rounded-2xl bg-gray-200 dark:bg-gray-800 flex items-center justify-center">
                             <AutoImageCarousel 
                               images={[
-                                "/images/afshanCaricature.png",
-                                "/images/afshanCaricatureful.png"
+                                `${import.meta.env.BASE_URL}images/afshanCaricature.png`,
+                                `${import.meta.env.BASE_URL}images/afshanCaricatureful.png`
                                 // "/images/einstine.png"
                               ]}
                             />
